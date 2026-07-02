@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ReadySpace Test</title>
+</head>
+<body>
+    <h1>Hello ReadySpace!</h1>
+    <p>This website is deployed from GitHub.</p>
+</body>
+</html>
